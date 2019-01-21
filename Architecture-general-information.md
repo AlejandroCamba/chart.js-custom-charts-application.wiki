@@ -35,4 +35,6 @@ app
     .
 ```
 
-Folders respect parent/child relations, meaning that all folders are childs of ```bash app.component.ts```, and all folders within ```bash composite-graph-view``` are childs of composite-graph-view.component.ts and so on.
+Folders respect parent/child relations, meaning that all folders are childs of ```app.component.ts```, and all folders within ```composite-graph-view``` are childs of composite-graph-view.component.ts and so on, so it is quite easy to see that composite-graph view has both capacity-offload graph and concurrent-viewers graph.
+
+While footer **is a child** of ```composite-graph-view```, it wraps such big functionalities that i decided to store it in a different folder.
