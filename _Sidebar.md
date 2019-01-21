@@ -1,7 +1,7 @@
 ## Documentation
 ***
-* Getting Started:
-   + [Instructions](https://github.com/AlejandroCamba/frontend-application-test/wiki/Installation-instructions)
+* Instructions:
+   + [Getting Started](https://github.com/AlejandroCamba/frontend-application-test/wiki/Installation-instructions)
 
 * Architecture:
    + [General Information](https://github.com/AlejandroCamba/frontend-application-test/wiki/Architecture-general-information)
