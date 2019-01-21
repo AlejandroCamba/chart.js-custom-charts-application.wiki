@@ -1,0 +1,1 @@
+Architecture general information
