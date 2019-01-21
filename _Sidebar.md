@@ -4,7 +4,7 @@
    + [Getting Started](https://github.com/AlejandroCamba/frontend-application-test/wiki/Installation-instructions)
 
 * Architecture:
-   + [General Information](https://github.com/AlejandroCamba/frontend-application-test/wiki/Architecture-general-information)
+   + [General Information](https://github.com/AlejandroCamba/frontend-application-test/wiki/Architecture)
 
 * Libraries:
    + [Bootstrap.js](https://github.com/AlejandroCamba/frontend-application-test/wiki/Bootstrap-information)
