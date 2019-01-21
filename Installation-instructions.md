@@ -1,5 +1,7 @@
-# Installation
+# Getting Started
 
-Download or clone the repo, once done follow [these](https://github.com/AlejandroCamba/frontend-application-test/blob/master/README.md) instructions to run the project.
+First download or clone the repository, once you've done that follow [these](https://github.com/AlejandroCamba/frontend-application-test/blob/master/README.md) instructions to run the project but in order to login you need to get the backend server up and running, backend is located in _**backend**_ folder. 
 
-Backend is located in _**backend**_ folder, after cloning/downloading this repository, proceed to unzip the file _**frontend-test-backend.zip**_ then follow README.md instructions to start the server.
+After cloning/downloading this repository, go ahead and unzip the file _**frontend-test-backend.zip**_ and follow README.md instructions to start the server.
+
+Done!
