@@ -1,6 +1,13 @@
 # Getting Started
 
-Download or clone the repository, once you've done that follow [these](https://github.com/AlejandroCamba/frontend-application-test/blob/master/README.md) instructions to run the project but in order to login you need to get the backend server up and running, _**backend**_ is located at root in folder
+Preferably download the repository, once you've done you can follow [these](https://github.com/AlejandroCamba/frontend-application-test/blob/master/README.md) instructions to run the project or simply navigate to root folder and run: 
+
+```bash
+npm install
+npm start
+```
+
+Once the project is built, in order to login you need to get the backend server up and running, _**backend**_ is located at root in folder
 
 ```bash
 /backend
