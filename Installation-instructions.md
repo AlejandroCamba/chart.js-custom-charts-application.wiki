@@ -12,7 +12,7 @@ After cloning/downloading this repository, go ahead and unzip the file
 frontend-test-backend.zip
 ```
 
-and follow instructions from README.md file to start the server.
+move ```backend``` folder to any location you like, navigate to it from terminal and start the server following the instructions from ```README.md``` file in ```frontend-test-backend``` folder.
 
 
 ***
