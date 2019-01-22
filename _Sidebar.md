@@ -14,7 +14,6 @@
    + [Login](https://github.com/AlejandroCamba/frontend-application-test/wiki/Login-implementation)
    + [Charts](https://github.com/AlejandroCamba/frontend-application-test/wiki/Charts-implementation)
    + [Tooltip](https://github.com/AlejandroCamba/frontend-application-test/wiki/Tooltip-implementation)
-   + [Data](https://github.com/AlejandroCamba/frontend-application-test/wiki/Data-manipulation)
 
 * Backend:
    + [General Information](https://github.com/AlejandroCamba/frontend-application-test/wiki/Backend-general)
